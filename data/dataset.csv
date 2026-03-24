@@ -1,0 +1,2 @@
+participant_id,age,sex,dataset,session,run,split,T1aff_path,synthseg_path
+sub-ID000,60.0,Female,DATASET,ses-m000,run-unique,train,/path/to/T1w.nii.gz,/path/to/synthseg/segmentation.nii.gz

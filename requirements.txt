@@ -1,0 +1,22 @@
+# Core deep learning
+torch==2.0.1
+lightning==2.2.0.post0
+torchmetrics==1.0.0
+
+# Data handling and numerics
+numpy==1.25.1
+pandas==2.2.3
+scipy==1.11.1
+
+# Medical imaging
+nibabel==5.1.0
+torchio==0.20.0
+
+# Training utilities
+matplotlib==3.7.2
+tqdm==4.65.0
+tensorboard==2.13.0
+
+# Config / typing helpers used in config.py
+dataclasses-json==0.6.7
+enforce-typing==1.0.0.post1
